@@ -1,0 +1,31 @@
+Algoritmo  Ejercicio8
+	Definir opcion, cantidad Como Entero
+	Definir precio, total Como Real
+	
+	Escribir "Seleccione el sector del estadio:"
+	Escribir "1. Palco (Q300.00)"
+	Escribir "2. Tribuna (Q112.50)"
+	Escribir "3. Preferencia (Q62.50)"
+	Escribir "4. Generales (Q40.00)"
+	Leer opcion
+	
+	Segun opcion Hacer
+		1:
+			precio = 300
+		2:
+			precio = 112.5
+		3:
+			precio = 62.5
+		4:
+			precio = 40
+		De Otro Modo:
+			Escribir "Opción no válida"
+FinSegun
+
+Escribir "Ingrese la cantidad de entradas:"
+Leer cantidad
+
+total <- precio * cantidad
+
+Escribir "Total a pagar: Q", total
+FinProceso

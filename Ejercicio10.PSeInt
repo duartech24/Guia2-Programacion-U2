@@ -1,0 +1,50 @@
+Algoritmo Ejercicio10
+		Definir cantidad, opcion Como Entero
+		Definir precioUnitario, iva, precioConIVA, nit Como Real
+		Definir totalSinDescuento, descuento, montoDescuento, totalPagar Como Real
+		Definir formaPago Como Cadena
+		
+		precioUnitario = 650
+		iva = 0.12
+		
+		Escribir "Ingrese la cantidad de impresoras:"
+		Leer cantidad
+		
+		Escribir "Seleccione la forma de pago:"
+		Escribir "1. Efectivo (10%)"
+		Escribir "2. Tarjeta de crédito (5%)"
+		Escribir "3. Vale de regalo (15%)"
+		Leer opcion
+		
+		precioConIVA = precioUnitario + (precioUnitario * iva)
+		
+		totalSinDescuento = precioConIVA * cantidad
+		
+		Escribir "Ingrese el nit"
+		Leer nit
+		Segun opcion Hacer
+			1:
+				descuento = 0.10
+				formaPago = "Efectivo"
+			2:
+				descuento = 0.05
+				formaPago = "Tarjeta de credito"
+			3:
+				descuento = 0.15
+				formaPago = "Vale de regalo"
+			De Otro Modo:
+				Escribir "Opción no válida"
+FinSegun
+
+montoDescuento = totalSinDescuento * descuento
+totalPagar = totalSinDescuento - montoDescuento
+
+Escribir "*****DETALLE DE COMPRA*****"
+Escribir "NIT: ", nit
+Escribir "Cantidad de impresoras: ", cantidad
+Escribir "Precio unitario con IVA: Q", precioConIVA
+Escribir "Total sin descuento: Q", totalSinDescuento
+Escribir "Forma de pago: ", formaPago
+Escribir "Descuento aplicado: Q", montoDescuento
+Escribir "Total a pagar: Q", totalPagar
+FinAlgoritmo

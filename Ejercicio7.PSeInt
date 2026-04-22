@@ -1,0 +1,18 @@
+Algoritmo Ejercicio7
+    Definir caracter Como Caracter
+    
+    Escribir "Ingrese un carácter:"
+    Leer caracter
+    
+    Si caracter = "a" O caracter = "e" O caracter = "i" O caracter = "o" O caracter = "u" O caracter = "A" O caracter = "E" O caracter = "I" O caracter = "O" O caracter = "U"
+		
+        Escribir "Es una vocal"
+        
+    Sino
+        Si caracter >= "0" Y caracter <= "9"
+            Escribir "Es un dígito"
+        Sino
+            Escribir "No es vocal ni dígito"
+        FinSi
+    FinSi
+FinProceso
